@@ -10,6 +10,14 @@ check:
 ci:
     zig build ci
 
+[doc('Build the documentation site and fail on a broken link')]
+docs:
+    uv run --only-group docs zensical build --strict
+
+[doc('Serve the documentation site with live reload')]
+docs-run:
+    uv run --only-group docs zensical serve
+
 [doc('Format build.zig, every source file, the host runner, and the guest Python SDK')]
 fmt:
     zig fmt build.zig src

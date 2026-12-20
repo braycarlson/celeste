@@ -4,6 +4,7 @@
 __pycache__/
 celeste.memory
 images/
+site/
 tests/conformance/go/conformance
 zig-out/
 zig-pkg/
