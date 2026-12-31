@@ -1,0 +1,10 @@
+extend_select = ["TS022", "TS026"]
+parameter_exempt_types = ["Details", "Event", "RegisterValue", "Seed", "Word"]
+
+[extend-per-file-ignores]
+"guest/**/*.go" = ["TS029"]
+"tests/conformance/go/*.go" = ["TS029"]
+"tests/fixtures/ledger/src/ledger/settings.py" = ["TS005"]
+"tests/fixtures/ledger/src/ledger/transfers.py" = ["TS005", "TS061"]
+"guest/sdk/python/celeste/lifecycle.py" = ["TS005"]
+"guest/sdk/python/celeste/properties.py" = ["TS005"]

@@ -1,0 +1,10 @@
+.env
+.tigerstyle_cache/
+.zig-cache/
+__pycache__/
+celeste.memory
+images/
+site/
+tests/conformance/go/conformance
+zig-out/
+zig-pkg/

@@ -1,0 +1,11 @@
+[project]
+site_name = "celeste"
+site_description = "A hypervisor for deterministic simulation testing."
+site_url = "https://braycarlson.github.io/celeste/"
+repo_name = "braycarlson/celeste"
+repo_url = "https://github.com/braycarlson/celeste"
+copyright = "Copyright (c) 2026 Brayden Carlson"
+dev_addr = "localhost:7601"
+
+[project.theme]
+favicon = "assets/celeste-icon-on-light-32.png"
